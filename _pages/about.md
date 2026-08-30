@@ -27,7 +27,7 @@ redirect_from:
 - *2026.08*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TIP***
 - *2026.08*: &nbsp;🎉 One paper is accepted by ***EMNLP 2026***
 - *2026.07*: &nbsp;🎉 One paper is accepted by ***ACMMM 2026***
-- *2026.06*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TMM***
+- *2026.07*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TMM***
 - *2026.06*: &nbsp; I was Invited to serve as a reviewer for ***IJCV***
 - *2026.06*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TNNLS***
 - *2026.06*: &nbsp;🎉 One paper is accepted by ***IJCV*** (IF=10.3) 
@@ -64,8 +64,6 @@ redirect_from:
 
 # 📝 Selective Publications 
 
- **EMNLP 2026**. \[TH-CPL A\]
-  
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/emnlp26.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
