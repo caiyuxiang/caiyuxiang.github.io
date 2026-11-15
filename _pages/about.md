@@ -24,6 +24,10 @@ redirect_from:
 
 
 # 🔥 News
+- *2026.10*: &nbsp; I was Invited to serve as a reviewer for ***WWW 2027***
+- *2026.10*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TCSVT***
+- *2026.10*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TASLP***
+- *2026.09*: &nbsp; I was Invited to serve as a reviewer for ***ICLR 2027***
 - *2026.08*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TIP***
 - *2026.08*: &nbsp;🎉 One paper is accepted by ***EMNLP 2026***
 - *2026.07*: &nbsp;🎉 One paper is accepted by ***ACMMM 2026***
