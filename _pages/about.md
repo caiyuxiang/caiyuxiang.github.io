@@ -29,7 +29,7 @@ redirect_from:
 - *2026.10*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TASLP***
 - *2026.09*: &nbsp; I was Invited to serve as a reviewer for ***ICLR 2027***
 - *2026.08*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TIP***
-- *2026.08*: &nbsp;🎉 One paper is accepted by ***EMNLP 2026***
+- *2026.08*: &nbsp;🎉 One paper is accepted by ***EMNLP 2026 Oral***
 - *2026.07*: &nbsp;🎉 One paper is accepted by ***ACMMM 2026***
 - *2026.07*: &nbsp; I was Invited to serve as a reviewer for ***IEEE TMM***
 - *2026.06*: &nbsp; I was Invited to serve as a reviewer for ***IJCV***
@@ -68,7 +68,7 @@ redirect_from:
 
 # 📝 Selective Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/EMNLP2026.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 Oral</div><img src='images/EMNLP2026.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [VITAL: Visual-Semantic Dual Supervision for Enhanced and Interpretable Latent Reasoning in Medical MLLMs](https://2026.emnlp.org/)
@@ -190,7 +190,7 @@ Yankai Jiang, Qiaoru Li, Binlu Xu, Haoran Sun, Chao Ding, Junting Dong, **Yuxian
 </div>
 </div>
 
-- Qiaoru Li, Shaotian Liang, Jintao Chen, Haoran Sun, **Yuxiang Cai**\*, Jianwei Yin, Yankai Jiang\*. [VITAL: Visual-Semantic Dual Supervision for Enhanced and Interpretable Latent Reasoning in Medical MLLMs](https://2026.emnlp.org/). **EMNLP 2026**. \[TH-CPL A\]
+- Qiaoru Li, Shaotian Liang, Jintao Chen, Haoran Sun, **Yuxiang Cai**\*, Jianwei Yin, Yankai Jiang\*. [VITAL: Visual-Semantic Dual Supervision for Enhanced and Interpretable Latent Reasoning in Medical MLLMs](https://2026.emnlp.org/). **EMNLP 2026 Oral**. \[TH-CPL A\]
 - Rui Cheng, Meixing Shi, **Yuxiang Cai**\*, Jingcai Guo, Jianwei Yin, Zhi Chen\*. [Continual Video-MLLM Adaptation over Evolving Domains](https://2026.acmmm.org/). **ACMMM 2026**. \[CCF-A\]
 - Chen Zhang, Ge Su, Huaxiao Zhou, Lu Hao, Fenglin Zhu, Jintai Chen，**Yuxiang Cai**\*, Jianwei Yin, Hongxia Xu\*. [Federated Learning Meets Test-Time Adaptation: Methods, Challenges, and Future Directions](https://link.springer.com/journal/11263). **IJCV**. 2026. \[CCF-A\]
 - Bin Chen, **Yuxiang Cai**\*, Yadan Luo, Yi Zhang, Jianwei Yin, Zhi Chen\*. [Spectral Evolution-Guided Token Pruning in Large Multimodal Models](https://eccv.ecva.net/Conferences/2026). **ECCV 2026**. \[TH-CPL A\]
@@ -238,8 +238,8 @@ Yankai Jiang, Qiaoru Li, Binlu Xu, Haoran Sun, Chao Ding, Junting Dong, **Yuxian
 -->
 
 # 📚 Professional Activities
-- Reviewer for IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), International Conference on Machine Learning (ICML), ACM International Conference on Multimedia (ACMMM), AAAI Conference on Artificial Intelligence (AAAI), International Joint Conference on Artificial Intelligence (IJCAI), ...
-- Reviewer for IEEE Transactions on Image Processing (TIP), IEEE Transactions on Multimedia (TMM), International Journal of Computer Vision (IJCV), ACM Computing Surveys (CSUR), IEEE Transactions on Geoscience and Remote Sensing (TGRS), IEEE Transactions on Neural Networks and Learning Systems  (TNNLS), ...
+- Reviewer for IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), International Conference on Machine Learning (ICML), International Conference on Learning Representations (ICLR), ACM International Conference on Multimedia (ACMMM), AAAI Conference on Artificial Intelligence (AAAI), ACM Web Conference (WWW), International Joint Conference on Artificial Intelligence (IJCAI), ...
+- Reviewer for IEEE Transactions on Image Processing (TIP), IEEE Transactions on Multimedia (TMM), International Journal of Computer Vision (IJCV), ACM Computing Surveys (CSUR), IEEE Transactions on Geoscience and Remote Sensing (TGRS), IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), IEEE/ACM Transactions on Audio, Speech and Language Processing (TASLP), IEEE Transactions on Neural Networks and Learning Systems (TNNLS), ...
 
 # 🎓 Education
 - 2018.09 - 2023.12, Ph.D., Computer Science and Technology, Zhejiang University, Hangzhou.
