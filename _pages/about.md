@@ -71,6 +71,59 @@ redirect_from:
 
 # 📝 Selective Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027_SpatialCLI.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SpatialCLI: Learning to Reason With Spatial Tools, Then Without Them](https://aaai.org/conference/aaai/aaai-27/)
+
+Yang Zhou, Zixuan Huang, Sunzhu Li, Zhuo Yang, Chen Zhang, Shunian Chen, Caijun Yan, Jianyao Xu, Shunyu Liu, Weijie FU, Peiliang Li, Xiaozhi Chen, **Yuxiang Cai**\*
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> --> 
+- This paper proposes SpatialCLI, a framework that teaches VLMs to reason with spatial tools and progressively internalize the specialist perceptual capabilities they provide.
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027_TRUSTRL.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[TRUST-RL: Cross-Prompt Confidence Alignment for Single-Threshold Selective Prediction in Reasoning LLMs](https://aaai.org/conference/aaai/aaai-27/)
+
+Fenglin Zhu, Jiamin Shen, Weican Cao, Qiang Zeng, Jianxiang Huang, Tianning Li, **Yuxiang Cai**\*, Hongxia Xu\*
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> --> 
+- This paper proposes TRUST-RL, a plug-in extension to group-wise reinforcement learning that aligns intrinsic confidence both within and across prompts, without generating confidence tokens or training an auxiliary confidence model.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027_REVEAL.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[REVEAL: A Rubric-Guided Agent for Explicit Evidence Sufficiency Verification in Long-Video Question Answering](https://aaai.org/conference/aaai/aaai-27/)
+
+Caijun Yan, Yang Zhou, Meixing Shi, Haoran Sun, Yichen Li, **Yuxiang Cai**\*, Yankai Jiang\*
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> --> 
+- This paper proposes REVEAL, a rubric-guided agent framework.
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI2027_MedPixel.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation](https://aaai.org/conference/aaai/aaai-27/)
+
+Haoyu Yang, Meixing Shi, Zengjie Chen, Haoran Sun, HAITAO LENG, Xiaoming Shi, **Yuxiang Cai**\*, Yankai Jiang\*
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> --> 
+- This paper proposes MedPixel, a unified medical pixel-language model built around a shared language--mask interface.
+</div>
+</div>
+
+
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 Oral</div><img src='images/EMNLP2026.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
