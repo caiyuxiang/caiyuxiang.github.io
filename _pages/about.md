@@ -276,9 +276,9 @@ Yankai Jiang, Qiaoru Li, Binlu Xu, Haoran Sun, Chao Ding, Junting Dong, **Yuxian
 
 
 # 👏 Awards
+- 2026年示范性软件学院联盟关键软件技术创新成果
 - 2024年度中国商业联合会科技进步奖特等奖
 - 2024年示范性软件学院软件技术创新成果
-- 2026年示范性软件学院联盟关键软件技术创新成果
 
 
 # 📓 Selective Patents 
